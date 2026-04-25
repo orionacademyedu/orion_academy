@@ -1,38 +1,954 @@
-.App {
+/* ==================================================
+   ORION ACADEMY WEBSITE CSS
+   Ye file website ka full design, layout aur mobile responsive styling control karti hai
+   Note: Sirf formatting aur Hinglish comments add kiye gaye hain, CSS values same hain
+================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f7ff;
+  color: #0b1f44;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ================================
+NAVBAR SECTION
+Ye upar wala menu, logo aur navigation links control karta hai
+================================ */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(90deg, #061b49, #0b2b70);
+  color: white;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoIcon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: #ffc400;
+  color: #061b49;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.logoBox h1 {
+  font-size: 24px;
+  text-transform: uppercase;
+}
+
+.logoBox p {
+  font-size: 13px;
+  color: #ffc400;
+  font-weight: 600;
+}
+
+.navLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.navLinks a {
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.joinBtn {
+  background: linear-gradient(135deg, #ffc400, #ff8a00);
+  color: #061b49;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(255, 196, 0, 0.3);
+}
+
+/* ================================
+HERO SECTION
+Ye sabse upar ka main banner section control karta hai
+================================ */
+.hero {
+  min-height: 620px;
+  padding: 80px 6%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 45px;
+  align-items: center;
+  color: white;
+  background: linear-gradient(rgba(6, 27, 73, 0.86), rgba(6, 27, 73, 0.9)),
+  url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.smallBadge {
+  display: inline-block;
+  background: #ffc400;
+  color: #061b49;
+  padding: 9px 18px;
+  border-radius: 50px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.hero h2 {
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero h2 span {
+  color: #ffc400;
+}
+
+.heroPara {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 620px;
+  color: #eef3ff;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.heroButtons a {
+  background: #ffc400;
+  color: #061b49;
+  padding: 13px 22px;
+  border-radius: 12px;
+  font-weight: 800;
+}
+
+.outlineBtn {
+  background: transparent !important;
+  color: white !important;
+  border: 2px solid white;
+}
+
+/* ================================
+HERO CARD / PASS DIRECTLY BOX
+Ye hero ke andar wala white information card control karta hai
+================================ */
+.heroCard {
+  background: white;
+  color: #061b49;
+  padding: 34px;
+  border-radius: 24px;
+  border-left: 8px solid #ffc400;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+.heroCard h3 {
+  font-size: 30px;
+  color: #d71920;
+  margin-bottom: 12px;
+}
+
+.heroCard p {
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.heroPoints {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.heroPoints span {
+  background: #eef3ff;
+  color: #061b49;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ================================
+COMMON SECTION STYLING
+Ye har normal section ki padding, background aur heading control karta hai
+================================ */
+.section {
+  padding: 75px 6%;
+  scroll-margin-top: 110px;
+}
+
+.section:nth-of-type(odd) {
+  background: #ffffff;
+}
+
+.section:nth-of-type(even) {
+  background: #eef4ff;
+}
+
+.sectionTag {
+  color: #d71920;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.center {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.sectionHeading {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 34px;
+  color: #061b49;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+/* ================================
+ABOUT US SECTION
+Ye about image aur about text box control karta hai
+================================ */
+.about {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 45px;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.aboutImg img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 14px 35px rgba(6, 27, 73, 0.14);
+}
+
+.aboutText {
+  background: #eef4ff;
+  padding: 34px;
+  border-radius: 22px;
+  border-left: 6px solid #ffc400;
+}
+
+.aboutText h2,
+.contact h2 {
+  font-size: 34px;
+  margin-bottom: 14px;
+  color: #061b49;
+}
+
+.aboutText p,
+.contact p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #344054;
+}
+
+/* ================================
+COURSES / BATCHES SECTION
+Ye batches/course cards ka grid aur design control karta hai
+================================ */
+.courseGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.courseCard {
+  background: white;
+  padding: 26px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(6, 27, 73, 0.08);
+  border: 1px solid #e6ecf7;
+}
+
+.courseCard:nth-child(1) {
+  background: #fff7d6;
+}
+
+.courseCard:nth-child(2) {
+  background: #eaf4ff;
+}
+
+.courseCard:nth-child(3) {
+  background: #f2ecff;
+}
+
+.courseCard:nth-child(4) {
+  background: #eafff3;
+}
+
+.courseIcon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.courseCard h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.courseCard h4 {
+  font-size: 16px;
+  color: #d71920;
+  margin-bottom: 8px;
+}
+
+.courseCard p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475467;
+}
+
+/* ================================
+WHY JOIN SECTION
+Ye Why Join Orion Academy cards aur dark background control karta hai
+================================ */
+.whySection {
+  background: linear-gradient(135deg, #061b49, #102f75);
   color: white;
+  padding: 70px 6%;
 }
 
-.App-link {
-  color: #61dafb;
+.whySection .sectionTag {
+  color: #ffc400;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.whyCard {
+  background: white;
+  color: #061b49;
+  padding: 20px;
+  border-radius: 16px;
+  border-left: 5px solid #ffc400;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ================================
+TOPPERS SECTION
+Ye toppers cards, student photo aur marks design control karta hai
+================================ */
+.topperGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.smallGrid {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.topSpace {
+  margin-top: 60px;
+}
+
+.topperCard {
+  background: white;
+  padding: 16px 10px;
+  text-align: center;
+  border-radius: 16px;
+  border-top: 5px solid #ffc400;
+  box-shadow: 0 8px 20px rgba(6, 27, 73, 0.08);
+}
+
+.studentPhoto {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #e7ebf2;
+  border: 3px solid #ffc400;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  color: #667085;
+}
+
+.topperCard h4 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.topperCard h3 {
+  font-size: 18px;
+  color: #d71920;
+}
+
+.topperCard p {
+  font-size: 11px;
+  color: #667085;
+  font-weight: 600;
+  margin-top: 3px;
+}
+
+/* ================================
+CONTACT US SECTION
+Ye contact info box aur form design control karta hai
+================================ */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: #eef4ff;
+}
+
+.contact > div:first-child,
+.contactForm {
+  background: white;
+  padding: 32px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(6, 27, 73, 0.08);
+}
+
+.contactForm input,
+.contactForm select,
+.contactForm textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.contactForm textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contactForm button {
+  background: #ffc400;
+  color: #061b49;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 50px;
+  background: #25d366;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 50px;
+  font-weight: 800;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  z-index: 90;
+}
+
+/* ================================
+FOOTER SECTION
+Ye website ke bottom footer ko control karta hai
+================================ */
+.footer {
+  background: #061b49;
+  color: white;
+  padding: 26px 6%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 4px solid #ffc400;
+}
+
+.footer a {
+  color: #ffc400;
+}
+
+/* ================================
+RESPONSIVE BASE SETTINGS
+Ye tablet aur mobile screen ke liye basic layout change karta hai
+================================ */
+@media (max-width: 1000px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .navLinks {
+    flex-wrap: wrap;
+    justify-content: center;
   }
+
+  .hero,
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .courseGrid,
+  .topperGrid,
+  .smallGrid,
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .joinBtn {
+    display: none;
+  }
+
+  .hero {
+    padding: 55px 5%;
+    min-height: auto;
+  }
+
+  .hero h2 {
+    font-size: 42px;
+  }
+
+  .heroPoints,
+  .courseGrid,
+  .topperGrid,
+  .smallGrid,
+  .whyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 5%;
+  }
+
+  .footer {
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+.logoImg {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* ================================
+FINAL MOBILE FIXES
+Ye mobile par navbar, hero aur toppers ko compact karta hai
+================================ */
+@media (max-width: 768px) {
+
+  /* ================================
+  NAVBAR SECTION
+  Ye upar wala menu, logo aur navigation links control karta hai
+  ================================ */
+  .navbar {
+    padding: 12px 4%;
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .logoImg {
+    width: 55px;
+    height: 55px;
+  }
+
+  .logoBox h1 {
+    font-size: 18px;
+  }
+
+  .logoBox p {
+    font-size: 11px;
+  }
+
+  .navLinks {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navLinks a {
+    font-size: 13px;
+  }
+
+  /* ================================
+  HERO SECTION
+  Ye sabse upar ka main banner section control karta hai
+  ================================ */
+  .hero {
+    padding: 35px 5%;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+    line-height: 1.15;
+  }
+
+  .heroPara {
+    font-size: 15px;
+  }
+
+  .heroButtons {
+    justify-content: center;
+  }
+
+  .heroCard {
+    padding: 22px;
+  }
+
+  .heroPoints {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeading {
+    font-size: 28px;
+  }
+
+  /* TOPPER FIX (2 per row) */
+  .topperGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .topperCard {
+    padding: 10px 6px;
+  }
+
+  .topperCard h3 {
+    font-size: 14px;
+  }
+
+  .topperCard h4 {
+    font-size: 11px;
+  }
+
+  .topperCard p {
+    font-size: 10px;
+  }
+
+  .studentPhoto {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* ================================
+EXTRA SMALL MOBILE FIXES
+Ye chhote phones ke liye hero, buttons aur WhatsApp button adjust karta hai
+================================ */
+@media (max-width: 480px) {
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .heroButtons a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .whatsapp {
+    right: 12px;
+    bottom: 20px;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+}
+
+/* About image ko mobile par chota karne ke liye */
+@media (max-width: 768px) {
+  .aboutImg img {
+    height: 200px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutImg img {
+    height: 160px;
+  }
+}
+
+/* About text box ko mobile par compact karne ke liye */
+@media (max-width: 768px) {
+  .aboutText {
+    padding: 20px;
+  }
+
+  .aboutText h2 {
+    font-size: 26px;
+  }
+
+  .aboutText p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutText {
+    padding: 16px;
+  }
+
+  .aboutText h2 {
+    font-size: 22px;
+  }
+
+  .aboutText p {
+    font-size: 13px;
+  }
+}
+
+/* Course/Batches cards ko mobile par 2-column aur compact rakhne ke liye */
+@media (max-width: 768px) {
+  .courseGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .courseCard {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .courseCard h3 {
+    font-size: 14px;
+  }
+
+  .courseCard h4 {
+    font-size: 12px;
+  }
+
+  .courseCard p {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .courseIcon {
+    font-size: 24px;
+  }
+}
+
+/* Small mobile par bhi 2 course cards ek row me rakhne ke liye */
+@media (max-width: 480px) {
+  .courseGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .courseCard {
+    padding: 10px;
+  }
+
+  .courseCard h3 {
+    font-size: 13px;
+  }
+
+  .courseCard h4 {
+    font-size: 11px;
+  }
+
+  .courseCard p {
+    font-size: 10px;
+  }
+
+  .courseIcon {
+    font-size: 20px;
+  }
+}
+
+/* ================================
+WHY SECTION MOBILE FIX
+Ye mobile par Why Join section ko chota aur 2-column banata hai
+================================ */
+@media (max-width: 768px) {
+  .whySection {
+    padding: 50px 5%;
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .whyCard {
+    padding: 14px;
+    font-size: 13px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .whyCard {
+    padding: 12px;
+    font-size: 12px;
+  }
+}
+
+/* ================================
+PASS DIRECTLY MOBILE FIX
+Ye mobile par Pass Directly card aur points ko chota karta hai
+================================ */
+@media (max-width: 768px) {
+  .heroCard {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .heroCard h3 {
+    font-size: 22px;
+  }
+
+  .heroCard p {
+    font-size: 14px;
+  }
+
+  .heroPoints {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .heroPoints span {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroCard {
+    padding: 14px;
+  }
+
+  .heroCard h3 {
+    font-size: 18px;
+  }
+
+  .heroCard p {
+    font-size: 13px;
+  }
+
+  .heroPoints {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .heroPoints span {
+    font-size: 11px;
+    padding: 8px;
+  }
+}
+
+/* ================================
+CONTACT SECTION MOBILE FIX
+Ye mobile par contact info aur form ko compact karta hai
+================================ */
+@media (max-width: 768px) {
+  .contact {
+    gap: 20px;
+  }
+
+  .contact > div:first-child,
+  .contactForm {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .contact h2 {
+    font-size: 26px;
+  }
+
+  .contact p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .contactForm input,
+  .contactForm select,
+  .contactForm textarea {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .contactForm button {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact > div:first-child,
+  .contactForm {
+    padding: 16px;
+  }
+
+  .contact h2 {
+    font-size: 22px;
+  }
+
+  .contact p {
+    font-size: 13px;
+  }
+
+  .contactForm input,
+  .contactForm textarea {
+    font-size: 13px;
+  }
+
+  .contactForm button {
+    width: 100%;
+  }
+}
+
+/* ================================
+SUCCESS MSSG CSS
+Ye FORM SUCCESS KARNE KE BAAD JO POP UP ATA HAI NA VOH STYLE KARTA HAI 
+================================ */
+
+.successMsg {
+  background: #e6fffa;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.contactForm button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }
